@@ -1,6 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  basePath: "/tacoshopreno",
+  basePath: "/",
   typescript: {
     ignoreBuildErrors: true,
   },
