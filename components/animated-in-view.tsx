@@ -6,7 +6,7 @@ import { useInView } from "@/hooks/use-in-view"
 type AnimationVariant = "fade-in" | "fade-in-up"
 
 interface AnimatedInViewProps {
-  as?: keyof JSX.IntrinsicElements
+  as?: React.ElementType
   children: React.ReactNode
   className?: string
   delay?: number
@@ -20,7 +20,7 @@ export default function AnimatedInView({
   delay = 0,
   variant = "fade-in-up",
 }: AnimatedInViewProps) {
-  const Component = as
+  const Component: React.ElementType = as
   const { ref, isInView } = useInView()
 
   const baseClasses = "opacity-0"
