@@ -132,7 +132,7 @@ export default function HomeContent({ initialContent }: HomeContentProps) {
       <header className="relative z-50 grid min-h-[104px] grid-cols-[220px_1fr_220px] items-center gap-6 border-b border-dark/10 bg-white/95 px-[4vw] max-[900px]:sticky max-[900px]:top-0 max-[900px]:min-h-[76px] max-[900px]:grid-cols-[auto_1fr] max-[900px]:px-[18px]">
         <a className="group w-fit" href="#top" aria-label="Taco Shop home" onClick={closeMenu}>
           <Image
-            src="/images/logo.png"
+            src="/images/icon.svg"
             alt="Taco Shop"
             width={132}
             height={82}
@@ -304,7 +304,7 @@ export default function HomeContent({ initialContent }: HomeContentProps) {
       </section>
 
       <footer className="grid grid-cols-[auto_1fr_auto] items-center gap-7 bg-white px-[5vw] py-9 max-[760px]:grid-cols-1 max-[760px]:justify-items-start">
-        <Image className="h-[72px] w-[82px] object-contain" src="/images/logo.png" alt="Taco Shop" width={82} height={72} />
+        <Image className="h-[72px] w-[82px] object-contain" src="/images/icon.svg" alt="Taco Shop" width={82} height={72} />
         <p className="text-dark/60">Fresh street tacos in downtown Reno.</p>
         <div className="flex flex-wrap gap-6 font-bold">
           {instagram && <a className="hover:text-coral" href={instagram.url} target="_blank" rel="noreferrer">Instagram</a>}
